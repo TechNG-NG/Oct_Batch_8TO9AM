@@ -2,3 +2,7 @@ Welcome to techNG
 Learn playwright
 
 Adding testcase 1
+Adding testcase 2
+Adding testcase 3
+Adding testcase 4
+Adding testcase 5
